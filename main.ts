@@ -1,17 +1,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const recipe = [
-  "Ruby Air 540 — original inspired-by blend, not the commercial formula. 10 mL, ~18% oil.",
-  "Buy (Perfumer's Apprentice/Eden Botanicals): saffron+jasmine, ambroxan, amberwood, synthetic ambergris, fir balsam, cedarwood, oakmoss, ethyl maltol (sugar-cane), perfumer's alcohol, amber spray, pipettes, strips.",
-  "Drops (~0.05 mL; 36 = 1.8 mL): ambroxan 9, amberwood 7, ambergris 4, ethyl maltol 10% sol. 5, saffron 2, jasmine 3, fir 2, cedar 3, oakmoss 1.",
-  "Blend: dissolve ambroxan+ethyl maltol in 6 mL alcohol till clear; add amberwood, ambergris, fir, cedar, oakmoss, swirl; jasmine+saffron last. Top to 10 mL, shake 30s.",
-  "Macerate 14d dark/cool, shake daily week 1. Strip check: day 3 sharp saffron; day 14 airy cotton-candy amber over dry cedar/fir, jasmine a glow.",
-  "Fixes (re-strip; one change at a time): too sweet +2 cedar, +1 oakmoss, rest 3d; too sharp +2 ambergris, +1 jasmine; weak +2 ambroxan.",
-  "Patch-test (oakmoss irritant); 2 sprays neck/pulses, don't rub. Store dark, <25°C; use in 12 months.",
-].join("\n");
+const text = `Amber Saffron Home Blend - original inspired-by Baccarat Rouge 540 style, not the commercial formula.
+Concentrate, 10.00 g: ambroxan (amberwood type) 3.50 g, hedione 2.00 g, ethyl maltol 10% in DPG 1.50 g, cedarwood 1.00 g, fir balsam 0.80 g, jasmine absolute 10% in DPG 0.50 g, saffron accord 10% in DPG 0.40 g, oakmoss 10% in DPG 0.10 g, DPG 0.20 g. Sum: 10.00 g.
+Mix: warm pre-dilutions and balsam in a vial in a 40C water bath 10 minutes, stir clear, add hedione and cedarwood, shake 1 minute.
+Dilute: 2.0 g concentrate + 8.0 g perfumer's alcohol = 10.0 g at 20% parfum. Macerate 3-4 weeks dark; shake daily week 1, then weekly. If cloudy, chill 24 hours, paper-filter.
+Wear 2 sprays on pulse points; do not rub. Store cool, dark, cap tight.
+Settled test: after 10 minutes on a blotter, saffron sparkle softens into burnt sugar over warm amberwood, no raw alcohol edge.
+Safety: patch test first; oakmoss stays a trace. Buy from aroma-chemical suppliers; weigh on a 0.01 g scale.`;
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), recipe + "\n", "utf8");
-console.log(`wrote ${recipe.length} chars to ${join(outDir, "entry.txt")}`);
+/* Weighed-formula hinge: every gram above sums to the stated 10.00 g total. */
+const dir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(dir, { recursive: true });
+writeFileSync(join(dir, "entry.txt"), text);

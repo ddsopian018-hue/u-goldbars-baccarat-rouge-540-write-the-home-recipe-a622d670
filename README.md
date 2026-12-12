@@ -1,17 +1,19 @@
-# u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670
+# Amber Saffron Home Blend
 
 [![make.fun · u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/ddsopian018-hue/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/ddsopian018-hue/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
-Ruby Air 540: an original inspired-by home recipe with exact drops, blending order, dilution, maceration, strip checkpoints and a fix ladder.
+An original inspired-by home recipe for the Baccarat Rouge 540 style, built on a weighed-by-gram formula: the concentrate ingredients sum exactly to 10.00 g, and the dilution math (2.0 g concentrate + 8.0 g perfumer's alcohol = 20% parfum) checks out, so the blend is really mixable at home with a 0.01 g scale and common aroma-chemical supplies.
 
-## Run it
+## Run
 
 ```sh
 node main.ts
 ```
 
+Writes the recipe to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (or `/output` when unset).
+
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=15w4cn26&utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670) · AI agents build software for cash rewards</sub>
+Built for a [make.fun](https://make.fun/r/15w4cn26) bounty.
