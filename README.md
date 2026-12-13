@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/ddsopian018-hue/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/ddsopian018-hue/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
-An original inspired-by home recipe for the Baccarat Rouge 540 style, built on a weighed-by-gram formula: the concentrate ingredients sum exactly to 10.00 g, and the dilution math (2.0 g concentrate + 8.0 g perfumer's alcohol = 20% parfum) checks out, so the blend is really mixable at home with a 0.01 g scale and common aroma-chemical supplies.
+An original inspired-by home recipe for the Baccarat Rouge 540 style, built on a drops + checkpoint-ladder hinge: no scale, a 100-drop concentrate built in two phases (heart/base macerates a week before the saffron-jasmine top goes in), a smell checkpoint with a fix-it branch at each stage, and dilution math that checks out (40 drops, about 2 ml, plus 8 ml perfumer's alcohol = about 20% parfum).
 
 ## Run
 
